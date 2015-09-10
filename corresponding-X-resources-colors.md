@@ -1,4 +1,4 @@
-For anyone that wants to make their ==xterm== or ==urxvt==, match ample-zen here's a good block to add to .Xresources. 
+For anyone that wants to make their `xterm` or `urxvt`, match ample-zen here's a good block to add to .Xresources. 
 
     *background:     #212121
     *foreground:     #bdbdb3
